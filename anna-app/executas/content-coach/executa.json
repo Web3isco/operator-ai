@@ -1,0 +1,11 @@
+{
+  "slug": "content-coach",
+  "name": "Content Coach",
+  "version": "1.0.0",
+  "executa_type": "skill",
+  "description": "Content strategy protocol for the Operator AI Anna App. Defines tone, reflection prompts, and how to interact with the content-generator tool.",
+
+  "tool_id": "skill-test-content-coach-12345678",
+  "type": "skill",
+  "enabled": true
+}

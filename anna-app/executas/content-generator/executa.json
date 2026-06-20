@@ -1,0 +1,21 @@
+{
+  "slug": "content-generator",
+  "name": "Content Generator",
+  "version": "1.0.0",
+  "executa_type": "tool",
+  "description": "Generates structured multi-platform social media content using host LLM sampling. Produces platform-specific output for Twitter/X, LinkedIn, Instagram, and TikTok.",
+
+  "tool_id": "tool-test-content-generator-12345678",
+  "type": "node",
+  "enabled": true,
+
+  "distribution": {
+    "active": "local",
+    "profiles": {
+      "local": {
+        "type": "local",
+        "supports_protocol": true
+      }
+    }
+  }
+}

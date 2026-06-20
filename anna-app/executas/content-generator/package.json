@@ -1,0 +1,7 @@
+{
+  "name": "content-generator",
+  "version": "1.0.0",
+  "description": "Operator AI content generation tool plugin",
+  "main": "content_generator_plugin.js",
+  "private": true
+}

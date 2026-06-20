@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operator AI</title>
+<style>
+:root {
+  --bg: #0b0d18; --surface: rgba(22,26,44,0.55);
+  --border: rgba(255,255,255,0.08); --text: #ecedf2;
+  --text-dim: rgba(236,237,242,0.62); --muted: rgba(236,237,242,0.42);
+  --accent-1: #60a5fa; --accent-2: #a78bfa;
+  --font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: var(--font); line-height: 1.6;
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+.container { max-width: 720px; margin: 0 auto; padding: 48px 24px; flex: 1; }
+header { margin-bottom: 48px; }
+h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text; }
+.tagline { color: var(--text-dim); font-size: 16px; margin-top: 8px; }
+.card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; padding: 24px; margin-bottom: 20px;
+  backdrop-filter: blur(12px);
+}
+.card h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.05em;
+  color: var(--accent-1); margin-bottom: 12px; }
+.card p, .card li { color: var(--text-dim); font-size: 15px; }
+ul { list-style: none; }
+ul li::before { content: ">"; color: var(--accent-2); margin-right: 8px; font-weight: 700; }
+ul li { margin-bottom: 6px; }
+a { color: var(--accent-1); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.platforms { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.platform-tag {
+  border: 1px solid var(--border); border-radius: 999px;
+  padding: 4px 12px; font-size: 12px; color: var(--text-dim);
+}
+.btn {
+  display: inline-block; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text);
+  border-radius: 12px; padding: 10px 20px; font-size: 14px;
+  font-weight: 600; text-decoration: none; transition: border-color 0.2s;
+}
+.btn:hover { border-color: rgba(255,255,255,0.2); text-decoration: none; }
+.btn--primary {
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+  border-color: transparent; color: #0b0d18;
+}
+.actions { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
+footer { text-align: center; padding: 24px; color: var(--muted); font-size: 13px; }
+code { background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Operator AI</h1>
+    <p class="tagline">One prompt, all platforms. Generate TikTok, Twitter/X, LinkedIn, and Instagram content from a single natural language command.</p>
+  </header>
+
+  <div class="card">
+    <h2>What it is</h2>
+    <p>Operator AI is an <strong>Anna App</strong> — a sandboxed AI-native app that runs on the Anna platform. It turns one plain-English prompt into structured, platform-optimized content ready to copy and post.</p>
+  </div>
+
+  <div class="card">
+    <h2>Supported platforms</h2>
+    <div class="platforms">
+      <span class="platform-tag">Twitter / X</span>
+      <span class="platform-tag">LinkedIn</span>
+      <span class="platform-tag">Instagram</span>
+      <span class="platform-tag">TikTok</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>How it works</h2>
+    <ul>
+      <li>Type a prompt like <em>"Generate a Twitter thread about AI startups"</em></li>
+      <li>Select target platforms</li>
+      <li>Content is generated via Anna's host LLM (<code>sampling/createMessage</code>)</li>
+      <li>Each platform gets its own structured output card</li>
+      <li>Copy, edit, or ask the Content Coach for refinements</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Architecture</h2>
+    <p>HTML/CSS/JS bundle in Anna's sandboxed iframe + Node.js Executa tool plugin with host LLM sampling + SKILL.md content-coach. Zero API keys, declared permissions, JSON-RPC 2.0 over stdio.</p>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn--primary" href="https://github.com/Web3isco/operator-ai">View source on GitHub</a>
+    <a class="btn" href="https://anna.partners/developers">Learn about Anna</a>
+  </div>
+</div>
+
+<footer>
+  Built for the <a href="https://dorahacks.io/hackathon/2204/detail">DoraHacks Anna AI-Native App Hackathon</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "slug": "operator-ai",
+  "name": "Operator AI",
+  "version": "0.1.0",
+  "tagline": "Generate multi-platform content with one prompt.",
+  "description": "Operator AI turns a single prompt into ready-to-post content for TikTok, Twitter/X, LinkedIn, and Instagram. Each platform gets its own structured output — hooks, scripts, threads, captions — crafted in the Story→Need→Answer→Proof format.\n\n**What's inside**\n\n- A premium dark-mode UI with animated platform cards.\n- `content-generator` — Executa tool that uses host LLM sampling to create structured per-platform content.\n- `content-coach` — Skill that defines how Anna interacts with the content generator.\n\n**How to use**\n\nMention the Operator AI app in any chat (`#operator-ai`) and describe what content you want. For example: _\"Generate a Twitter thread about AI startups\"_ or _\"Create TikTok and Instagram content for our new coffee blend.\"_ The app will generate platform-specific output you can copy, edit, and schedule.",
+  "category": "productivity",
+  "homepage_url": "",
+  "pricing_model": "free",
+  "bundled_executas": {
+    "content-generator": { "path": "./executas/content-generator" },
+    "content-coach": { "path": "./executas/content-coach" }
+  }
+}

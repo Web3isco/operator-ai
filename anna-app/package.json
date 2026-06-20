@@ -1,0 +1,19 @@
+{
+  "name": "operator-ai-anna-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Operator AI — Multi-platform content generation app for Anna",
+  "scripts": {
+    "dev": "anna-app dev",
+    "validate": "anna-app validate --strict",
+    "test": "echo \"See tests/plugin/ for contract tests\""
+  },
+  "devDependencies": {
+    "@anna-ai/cli": "^0.1.30"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
